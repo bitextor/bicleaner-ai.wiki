@@ -71,7 +71,7 @@ Good news: You can build everything needed to train Bicleaner from a single para
 ```bash
 cut -f1 corpus.en-is > mono.en
 cut -f2 corpus.en-is > mono.is
-``
+```
 
 * If you have TMXs, you can convert them to plain text by using [tmxt](https://github.com/sortiz/tmxt):
 
